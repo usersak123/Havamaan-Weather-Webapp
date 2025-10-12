@@ -36,3 +36,23 @@
 .glow-clock {
   animation: glow 2s ease-in-out infinite;
 }
+
+/* Smooth font + backdrop blur enhancements */
+body {
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  overflow-x: hidden;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+/* Subtle glowing circles (already handled inline, but fine-tuned) */
+.bg-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.3;
+}
