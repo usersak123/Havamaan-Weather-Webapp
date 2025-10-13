@@ -1,76 +1,103 @@
-Weather Finder App
 
-📖 Project Description
-Weather Finder is a modern, responsive web application built with Next.js and Tailwind CSS that fetches live weather data from the WeatherStack API. It provides an intuitive interface to search for weather in any city, displaying key details like temperature, humidity, wind speed, and more. The app features subtle animations, dynamic colorful backgrounds based on weather conditions, and lightweight particle effects (e.g., raindrops or snowflakes) for an engaging user experience.
+# 🌤️ Havamaan — Modern Weather Web App
 
-This project demonstrates:
+> A beautifully designed, responsive weather application that brings real-time weather data to your fingertips — powered by [WeatherStack API](https://weatherstack.com/) and built with **Next.js**, **Tailwind CSS**, and **Framer Motion**.
 
-Server-side API proxying for secure key handling.
-Client-side animations with Framer Motion.
-Responsive design for mobile/desktop.
-Weather-themed UI enhancements (gradients, emojis, glassmorphism).
-It's ideal for beginners learning Next.js, API integration, and modern React patterns. The free tier of WeatherStack (250 calls/month) is sufficient for development and demos.
+---
 
-✨ Features
-Live Weather Data: Fetches current temperature, humidity, wind speed, cloud cover, visibility, pressure, precipitation, and "feels like" temperature from WeatherStack.
-City Search: Simple input with Enter key support and loading states.
-Dynamic UI:
-Colorful gradients that change based on weather (e.g., sunny: yellow-orange-red; rainy: blue-purple-indigo).
-Glassmorphism cards with weather-themed borders and accents.
-Emoji-based weather icons with spin/scale animations.
-Animations (Framer Motion):
-Title slide-in.
-Search bar/button hover/focus effects (scale, glow).
-Weather card scale-up and fade-in.
-Temperature 3D flip on update.
-Staggered reveal for detail grid.
-Particles: CSS-based raindrops (blue) or snowflakes (sparkling white) for rainy/snowy conditions.
-Live Clock: Subtle top-right clock with golden glow (client-side to avoid hydration issues).
-Error Handling: Graceful messages for invalid cities or API errors.
-Responsive Design: Mobile-friendly (stacked layout, adaptive fonts/sizes).
-Performance: Lightweight—no heavy libraries beyond essentials. Hydration-safe (no SSR mismatches).
-Tech Stack:
+## 🌎 Overview
 
-Frontend: Next.js (Pages Router, JS), Tailwind CSS, Framer Motion.
-Backend: Next.js API routes (proxy for WeatherStack).
-API: WeatherStack (free tier: current weather, 250 calls/month).
-📋 Prerequisites
-Node.js: v18+ (download from nodejs.org).
-WeatherStack API Key: Free account at weatherstack.com (sign up, copy Access Key from dashboard).
-Git: For version control (optional, but recommended for deployment).
-🚀 Installation & Setup
-Clone or Create the Project:
+**Havamaan** (meaning *weather* in Marathi/Hindi) is a modern, minimalistic weather web app that allows users to:
 
-bash
+- 🌆 Search for any city around the world  
+- 🌡️ View live temperature, humidity, wind speed, and conditions  
+- 🎨 Experience weather-based dynamic backgrounds and animations  
+- 📱 Enjoy a smooth, responsive UI across all devices  
+- 🔒 Securely fetch data using a backend API proxy (no key exposure)  
 
-Run
-Copy code
-# If starting from scratch (matches your setup)
-npx create-next-app@latest weather-app --js --no-typescript --tailwind --eslint --no-app --no-src-dir
-cd weather-app
-Install Dependencies:
+Deployed live on **Vercel** → [havamaan-weather-webapp.vercel.app](https://havamaan-weather-webapp.vercel.app)
 
-bash
+---
 
-Run
-Copy code
-npm install framer-motion
-Framer Motion: For animations.
-(Tailwind is already included via create-next-app.)
-Add API Key:
+## 🧠 Tech Stack
 
-Create .env.local in the project root:
+| Layer | Technology | Description |
+| :-------------------- | :-------------------- | :------------------------------------------------------------- |
+| 🌐 **Frontend Framework** | [Next.js](https://nextjs.org/) | React-based SSR framework for fast, scalable web apps |
+| 🎨 **Styling** | [Tailwind CSS](https://tailwindcss.com/) | Utility-first CSS framework for modern UI design |
+| 💫 **Animations** | [Framer Motion](https://www.framer.com/motion/) | Smooth, fluid animations and transitions |
+| ☁️ **Weather Data** | [WeatherStack API](https://weatherstack.com/) | Provides real-time weather details |
+| 🔑 **Env Handling** | `.env.local` | Secure storage of private API keys |
+| 🧩 **Hosting** | [Vercel](https://vercel.com/) | Zero-config deployment platform for Next.js apps |
 
-Run
-Copy code
+
+---
+
+## ⚙️ Features
+
+✅ Real-time weather information  
+✅ Search by city name  
+✅ Weather-based background color & icons  
+✅ Smooth UI animations and transitions  
+✅ Responsive for mobile, tablet, and desktop  
+✅ Secure API key proxy (server-side fetching)  
+✅ Error handling for invalid or missing cities  
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/usersak123/Havamaan-Weather-Webapp.git
+cd Havamaan-Weather-Webapp
+````
+
+### 2️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+### 3️⃣ Add Environment Variable
+
+Create a `.env.local` file in the root directory and add your WeatherStack API key:
+
+```bash
 WEATHERSTACK_KEY=your_access_key_here
+```
 
-Run Locally:
+> 🧩 Get a free API key from [WeatherStack](https://weatherstack.com/)
 
-bash
+### 4️⃣ Run Development Server
 
-Run
-Copy code
+```bash
 npm run dev
-Open http://localhost:3000.
-Search a city (e.g., "London")—data loads with animations and colors.
+```
+
+Then open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 🧭 How It Works
+
+1. The user enters a city name.
+2. The frontend sends a request to `/api/weather?city=<city>`.
+3. The backend proxy (Next.js API Route) securely calls the **WeatherStack API** using the hidden key.
+4. The JSON weather data is returned to the frontend.
+5. UI updates dynamically — temperature, conditions, icons, and backgrounds all change in real time.
+
+---
+
+## 🌈 UI & Animation Highlights
+
+* **Dynamic backgrounds** change with weather conditions.
+* **Framer Motion** animations enhance user experience.
+* **Glassmorphism** card design for a futuristic feel.
+* **Hydration-safe clock** and weather icons.
+
+---
+
+### ⭐ If you like this project, give it a star on [GitHub!](https://github.com/usersak123/Havamaan-Weather-Webapp)
+
+```
